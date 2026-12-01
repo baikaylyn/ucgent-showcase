@@ -9,11 +9,13 @@
 <p align="center">
   <img alt="platform" src="https://img.shields.io/badge/platform-macOS%2013%2B-lightgrey">
   <img alt="device" src="https://img.shields.io/badge/device-iPadOS-blue">
-  <img alt="license" src="https://img.shields.io/badge/license-Proprietary-red">
+  <img alt="license" src="https://img.shields.io/badge/license-MIT-brightgreen">
 </p>
 
-> 本仓库仅用于产品展示与问题反馈，**不包含源代码**（闭源软件）。
+> **本项目已开源。** 源码、安装包与 Issue 都在 → <https://github.com/baikaylyn/ucgent>
 >
+> 本仓库保留为历史展示页，不再更新。
+
 > 与 Apple 无关联。「通用控制」是 Apple 的功能名称，这里仅用于说明实现方式不同。
 
 ---
@@ -81,11 +83,11 @@ Mac 端是一个常驻菜单栏的 App，负责截获键鼠、维护串口连接
 
 ## 下载
 
-暂不提供公开下载。仅作产品展示，如需了解或反馈问题，请在本仓库开 Issue。
+见源码仓的 [Releases](https://github.com/baikaylyn/ucgent/releases)。
 
 ## 许可
 
-专有软件，**源码不公开**。本仓库中的文字与图片仅用于产品介绍，未经许可不得复制、修改或再分发。详见 [LICENSE](LICENSE)。
+[MIT](LICENSE)。源码与安装包在 <https://github.com/baikaylyn/ucgent>。
 
 ## 反馈
 
