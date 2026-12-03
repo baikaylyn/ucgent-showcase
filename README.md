@@ -38,11 +38,11 @@ UcGent 让 Mac 的键盘和鼠标可以直接操作 iPad。
 
 | 安装部署 | iPad 键鼠 |
 |---|---|
-| ![安装部署](screenshots/setup.png) | ![iPad 键鼠](screenshots/settings.png) |
+| ![安装部署](screenshots/render/01-setup.jpg) | ![iPad 键鼠](screenshots/render/02-ipad.jpg) |
 
 | Mac 键鼠 | 通用 |
 |---|---|
-| ![Mac 键鼠](screenshots/mac.png) | ![通用](screenshots/general.png) |
+| ![Mac 键鼠](screenshots/render/03-mac.jpg) | ![通用](screenshots/render/04-general.jpg) |
 
 - **切换很轻**：Mac 指针推到屏幕边缘的小灰条上点一下，光标就进入 iPad；往回推、按 `⌥⌘←`，或 Esc 连按 3 次，回到 Mac。
 - **iPad 零安装**：iPad 只把它当成一套普通蓝牙键盘 + 鼠标，不装 App、不越狱。
