@@ -38,11 +38,11 @@ UcGent 让 Mac 的键盘和鼠标可以直接操作 iPad。
 
 | 安装部署 | iPad 键鼠 |
 |---|---|
-| ![安装部署](screenshots/render/01-setup.jpg) | ![iPad 键鼠](screenshots/render/02-ipad.jpg) |
+| ![安装部署](screenshots/light-theme/01-setup.jpg) | ![iPad 键鼠](screenshots/light-theme/02-ipad.jpg) |
 
 | Mac 键鼠 | 通用 |
 |---|---|
-| ![Mac 键鼠](screenshots/render/03-mac.jpg) | ![通用](screenshots/render/04-general.jpg) |
+| ![Mac 键鼠](screenshots/light-theme/03-mac.jpg) | ![通用](screenshots/light-theme/04-general.jpg) |
 
 - **切换很轻**：Mac 指针推到屏幕边缘的小灰条上点一下，光标就进入 iPad；往回推、按 `⌥⌘←`，或 Esc 连按 3 次，回到 Mac。
 - **iPad 零安装**：iPad 只把它当成一套普通蓝牙键盘 + 鼠标，不装 App、不越狱。
@@ -65,7 +65,7 @@ UcGent 让 Mac 的键盘和鼠标可以直接操作 iPad。
 - 键盘音量键 / 旋钮 → iPad 音量（标准 Consumer 媒体键）
 - 键盘亮度键（青龙 Ultra 的 F1/F2）→ iPad 亮度；两个键盘控制开关独立、默认关，开启后 F1/F2 不再作为普通功能键转发
 - 按住侧键 + 滚轮缩放：发送 iPad 能识别的键盘缩放快捷键，Safari、预览、备忘录等可用
-- 可调指针灵敏度（1.00× 为 1:1）、刷新节拍、小灰条位置/宽高/命中范围
+- 可调指针灵敏度（1.00× 为 1:1）、刷新节拍、小灰条所在屏幕 / 贴边 / 位置 / 宽高 / 命中范围
 - 可调 iPad 滚轮的自然滚动方向与 0.50×–3.00× 倍率
 
 ### Mac 鼠标增强（1.2.0）
@@ -114,6 +114,13 @@ UcGent 让 Mac 的键盘和鼠标可以直接操作 iPad。
 ## 更新了什么
 
 完整记录见 [CHANGELOG.md](CHANGELOG.md)。
+
+**1.3.0 — 浅色主题、边缘长按、灰条跨屏**
+
+- 新增浅色主题（纸白底 + 深青强调色），「通用 → 外观」可切跟随系统 / 浅色 / 深色，立即生效；深色保持原来的墨黑玻璃
+- 设置项改为列表式布局：标签在左、开关靠右，页签改成胶囊分段控件
+- 边缘回切可要求「在边缘按住右键约 0.4 秒」，避免手一甩就把光标推回 Mac；边缘右键不会传进 iPad
+- 小灰条可选「屏幕 + 贴边」，多显示器时能放到任意一块屏的任意一侧；进入/退出方向随 iPad 位置自动镜像
 
 **1.2.4 — 长按滚轮出全部后台**
 
